@@ -1,4 +1,13 @@
 Welcome to the Pemrogrman-Berorientasi-Objek wiki!
 
-### Pengertian Encapsulation : Enkapsulasi adalah penyembunyian informasi pada pemrograman berorientasi objek dimana penggunaan variabel dan metode hanya dapat diakses melalui kelas yang sama. Dalam konsep encapsulation, variabel di dalam kelas hanya dapat diakses oleh metode yang ada di dalam kelas tersebut. Hal ini dilakukan untuk memastikan bahwa variabel tersebut tidak dapat diubah oleh kelas lain yang tidak memiliki hak akses terhadap variabel tersebut.
+#### Pengertian Encapsulation : Enkapsulasi adalah penyembunyian informasi pada pemrograman berorientasi objek dimana penggunaan variabel dan metode hanya dapat diakses melalui kelas yang sama. Dalam konsep encapsulation, variabel di dalam kelas hanya dapat diakses oleh metode yang ada di dalam kelas tersebut. Hal ini dilakukan untuk memastikan bahwa variabel tersebut tidak dapat diubah oleh kelas lain yang tidak memiliki hak akses terhadap variabel tersebut.
+
+### Jenis - Jensi Encapsulation
+1. Public
+dalam java yang memungkinkan setiap variabel dan method yang di deklarasikan dalam class public dapat di akses oleh semua class yang sama,subclass atau non subclass yang sama di package yang sama, subclass dan non subclass di package yang berbeda.
+2. Protected
+dalam java yang dapat di deklarasikan untuk memproteksi suatu class agar setiapvariabel dan method yang dideklarasikan tidak dapat di akses oleh non subclass di dalam package yang sama. Dalam class protected, yang dapat mengakses variabel dan method nyaadalah jika methodnya berada pada classnya sama, subclass dan non sub yang sama di packageyang sama, dan subclass di package yang berbeda.
+3. Private
+suatu class setiap variabel dan method yang berada dalam class private ini hanya dapat diakses oleh class yang sama. Didalam bahasa pemgrograman java class yang bersifat private memproteksi agar semua variabel da nmethodnya tidak dapat di akses oleh semua subclass dan non subclass di package yang sama,dan subclass dan non subclass di package yang berbeda.
+
 
