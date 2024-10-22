@@ -22,52 +22,55 @@ suatu class setiap variabel dan method yang berada dalam class private ini hanya
 * Menghindari Konflik nama Variabel
 
 ### Contoh Code nya pengguna Java
-- Code Private Person 
-package Person;
+- Code Private Student
+package Student;
 
-public class PersonPrivate {
-    // Atribut private hanya bisa diakses di dalam kelas ini
-    private String name;  // private: hanya dapat diakses melalui getter dan setter
-    private int age;      // private: hanya dapat diakses melalui getter dan setter
+import Person.Person;
 
-    // Constructor untuk inisialisasi atribut
-    public PersonPrivate(String name, int age) {
-        this.name = name;   // Inisialisasi atribut private
-        this.age = age;     // Inisialisasi atribut private
+public class Student extends Person {
+    // Atribut khusus untuk subclass Student
+    private String studentId;
+
+    // Constructor subclass yang memanggil constructor superclass
+    public Student(String name, int age, String address, String studentId) {
+        super(name, age, address);  // Memanggil constructor dari superclass Person
+        this.studentId = studentId;
     }
 
-    // Getter untuk name (mengembalikan nilai name)
-    public String getName() {
-        return name;  // Mengambil nilai name yang private
+    // Method khusus untuk menampilkan informasi Student
+    public void displayStudentInfo() {
+        System.out.println("Student ID: " + studentId);
+        displayInfo();  // Memanggil method dari superclass untuk menampilkan name, age, dan address
     }
 
-    // Setter untuk name (mengubah nilai name)
-    public void setName(String name) {
-        this.name = name;  // Mengubah nilai name yang private
-    }
-
-    // Getter untuk age (mengembalikan nilai age)
-    public int getAge() {
-        return age;  // Mengambil nilai age yang private
-    }
-
-    // Setter untuk age (mengubah nilai age)
-    public void setAge(int age) {
-        if (age > 0) {  // Validasi untuk memastikan usia positif
-            this.age = age;  // Mengubah nilai age yang private
-        } else {
-            System.out.println("Umur harus positif!");
-        }
-    }
-
-    // Metode untuk menampilkan informasi
-    public void displayInfo() {
-        System.out.println("Name: " + name);  // Menampilkan name yang private
-        System.out.println("Age: " + age);    // Menampilkan age yang private
+    // Method untuk mengupdate student ID
+    public void updateStudentId(String newId) {
+        this.studentId = newId;
     }
 }
 
+Outputnya
+Student ID: S12345
+Name: Alice
+Age: 20
+Address: Wonderland
 
+Informasi setelah diubah:
+Student ID: S67890
+Name: Alice
+Age: 20
+Address: Wonderland
 
+Pada Code diatas penggunaan atribut dengan hak akses public, private, dan protected pada class Student serta relasinya dengan superclass Person:
+1. Hak Akses Private 
+Pada Class Student:
+Atribut studentId bersifat private:
 
+private String studentId;
+
+Karena bersifat private, atribut studentId hanya dapat diakses dan diubah melalui getter atau setter yang disediakan dalam class Student.
+- Atribut ini tidak bisa diakses langsung dari luar class Student ataupun dari superclass Person.
+- Untuk mengubah atau mengakses atribut ini, kita menyediakan method setter (updateStudentId()) dan method getter untuk digunakan dalam operasi manipulasi data.
+
+2. Hak Akses Public 
 
