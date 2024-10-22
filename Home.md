@@ -88,6 +88,9 @@ public String address;
 - Karena address bersifat public, atribut ini dapat diakses langsung dari mana saja, baik dari dalam subclass Student, dari class lain, atau dari luar package.
 - Dalam method displayInfo() di superclass Person, atribut address ditampilkan tanpa perlu menggunakan getter, karena hak aksesnya public.
 
+![image](https://github.com/user-attachments/assets/681d7fde-6b73-4af5-90fa-be3d32d3e898)
+
+
 1. Atribut studentId bersifat private:
 - Tidak dapat diakses langsung dari luar class Student.
 - Perubahan dilakukan melalui method public seperti updateStudentId().
