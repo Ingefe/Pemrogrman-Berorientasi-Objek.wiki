@@ -66,11 +66,34 @@ Pada Code diatas penggunaan atribut dengan hak akses public, private, dan protec
 Pada Class Student:
 Atribut studentId bersifat private:
 
-private String studentId;
+" private String studentId";
 
 Karena bersifat private, atribut studentId hanya dapat diakses dan diubah melalui getter atau setter yang disediakan dalam class Student.
 - Atribut ini tidak bisa diakses langsung dari luar class Student ataupun dari superclass Person.
 - Untuk mengubah atau mengakses atribut ini, kita menyediakan method setter (updateStudentId()) dan method getter untuk digunakan dalam operasi manipulasi data.
 
-2. Hak Akses Public 
+2. Hak Akses Protected 
+Pada Superclass Person:
+Atribut name dan age bersifat protected (didefinisikan di Person):
 
+protected String name;
+protected int age;
+
+- Atribut name dan age bisa diakses langsung oleh subclass Student karena hak akses protected memungkinkan subclass untuk mengakses atribut
+- Di dalam method displayInfo() di class Person, atribut name dan age diakses dan ditampilkan. Class Student bisa memanggil method ini untuk mengakses data tersebut.
+
+3. Hak Akses Public 
+
+public String address;
+- Karena address bersifat public, atribut ini dapat diakses langsung dari mana saja, baik dari dalam subclass Student, dari class lain, atau dari luar package.
+- Dalam method displayInfo() di superclass Person, atribut address ditampilkan tanpa perlu menggunakan getter, karena hak aksesnya public.
+
+1. Atribut studentId bersifat private:
+- Tidak dapat diakses langsung dari luar class Student.
+- Perubahan dilakukan melalui method public seperti updateStudentId().
+
+2 Atribut name dan age bersifat protected di superclass Person:
+
+- Bisa diakses dan dimodifikasi oleh subclass Student secara langsung atau melalui method yang ada di Person.
+3. Atribut address bersifat public di superclass Person:
+- Dapat diakses dari mana saja, baik dari dalam class, subclass, maupun dari class yang berada di luar package.
